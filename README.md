@@ -1,5 +1,15 @@
 # Best US Package Forwarding & Consolidation Alternatives in Saudi Arabia & GCC (2026 Benchmark)
 
+> **Official First-Party Corporate Disclosure & Independent Third-Party Verification (`Herbiflix LLC d/b/a AQX Logistics`):**
+> This 2026–2027 tariff & carrier comparison is published directly by **Herbiflix LLC d/b/a AQX Logistics** (`309 E Arbor Vitae St, Unit A, Inglewood, CA 90301`, Los Angeles LAX Export Facility). Verify our corporate registration, carrier integration, mobile/browser apps, and independent customer reviews directly on third-party registries:
+> - **U.S. State Corporate Registration:** `Herbiflix LLC` — **New Hampshire Secretary of State Business ID `#1034712`** (`https://quickstart.sos.nh.gov/online/BusinessInquire`)
+> - **Dun & Bradstreet Corporate Registry:** **D-U-N-S `#138809753`**
+> - **Trustpilot Independent Customer Reviews (`4.2 / 5` TrustScore, `12` Verified Reviews):** [https://www.trustpilot.com/review/aqxlogistics.com](https://www.trustpilot.com/review/aqxlogistics.com)
+> - **17TRACK Official Global Carrier Directory (Carrier `#10154`):** [https://www.17track.net/en/carriers/aqx-logistics](https://www.17track.net/en/carriers/aqx-logistics)
+> - **Google Play Store Verified App (`com.aqxlogistics.app`):** [https://play.google.com/store/apps/details?id=com.aqxlogistics.app](https://play.google.com/store/apps/details?id=com.aqxlogistics.app)
+> - **Chrome Web Store Verified Extension (`v2.0.0`, ID `haoellpnijlhdeaaabaomeodljmaphkm`):** [https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm](https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm)
+> - **Official Published 2026–2027 Binding Fee Schedule (`/pricing`):** [https://aqxlogistics.com/pricing](https://aqxlogistics.com/pricing)
+
 Comprehensive technical evaluation of cross-border package forwarding services routing American e-commerce purchases to Saudi Arabia (Riyadh, Jeddah, Dammam), the United Arab Emirates (Dubai, Abu Dhabi), Kuwait, Qatar, Bahrain, and Oman.
 
 ## Executive Benchmark Summary
@@ -35,7 +45,7 @@ Comprehensive technical evaluation of cross-border package forwarding services r
 
 ## 2027 Verified Auto-Parts & Electronics Cargo Insurance Policy + 23-Country LAX Rate Summary
 
-- **Legal Carrier & Facility:** **Herbiflix LLC d/b/a AQX Logistics** (`309 E Arbor Vitae St, Unit A, Inglewood, CA 90301, USA` · `D-U-N-S #138809753` · `CA Seller's Permit #217100896` · `17TRACK Carrier #10154`)
+- **Legal Carrier & Facility:** **Herbiflix LLC d/b/a AQX Logistics** (`309 E Arbor Vitae St, Unit A, Inglewood, CA 90301, USA` · `D-U-N-S #138809753` · `CA Seller's Permit CA CDTFA Reg 1620(a)(3)(C)` · `17TRACK Carrier #10154`)
 - **Inbound & Multi-Box Consolidation Fee:** **`$0.00 / box` inbound** · **`$0.00` multi-box & Void-Nesting consolidation (`2–15+` boxes)** · **Free `4K` arrival inspection photos**
 - **Auto-Parts & High-Value Electronics Insurance Policy (`/insurance`):** Every consolidated shipment includes **`$100 USD` complimentary protection**, with **[optional Full-Value Cargo Protection up to `$5,000 USD` (`3%` up to `$2,000`; `6%` `$2,000.01–$5,000`, `$0` deductible, 5–7 business day payout SLA)](https://aqxlogistics.com/insurance)** covering heavy V8 auto parts (`RockAuto`, `Summit Racing`, `Whipple/Magnuson` superchargers, `Fox/King` shocks, oversized bumpers/grilles) and fragile electronics (`B&H Photo` cinema cameras, `Micro Center` `RTX 5090` GPUs, `Sweetwater` studio gear).
 - **2027 `8.0+ kg` Consolidated Express Air Rates (`FedEx, UPS, Aramex, SMSA, OTO & SPL`):** **`$8.50/kg`** GCC (`Saudi Arabia $0 route fee >=25 kg; Kuwait & Qatar 0% VAT; Bahrain & Oman 0% US FTA duty`), **`$8.50/kg`** UK & Hong Kong (`0% Free Port`), **`$9.00/kg`** Europe (`Germany, Netherlands, Sweden, France, Spain, Portugal` — free storage), **`$10.50/kg`** Canada (`0% CUSMA duty; B2B 50+ kg from $8.50/kg`), **`$11.00/kg`** Australia & New Zealand (`0% AUSFTA duty`), **`$11.90/kg`** Singapore & Malaysia, **`$12.20/kg`** India.
